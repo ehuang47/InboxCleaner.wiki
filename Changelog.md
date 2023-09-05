@@ -1,8 +1,3 @@
-## Contents
-
-- [2023](#2023-09-04)
-- [2021](#2021-09-07)
-
 ## 2023-09-05
 
 - Updating error handling to use try-catch for async-await style, rather than .catch()
