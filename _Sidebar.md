@@ -1,1 +1,3 @@
 - [Home](https://github.com/ehuang47/InboxCleaner/wiki)
+- [Changelog](https://github.com/ehuang47/InboxCleaner/wiki/Changelog)
+- [Changelog](https://github.com/ehuang47/InboxCleaner/wiki/Changelog)
