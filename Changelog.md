@@ -13,8 +13,10 @@
   - Added `scripting` permission for `background` to inject `pageWorld.js`, which seems to have the core inboxsdk code.
   - Moving all content/service worker scripts and helpers into `/src`, since webpack bundles things nicely. Removing `web_accessible_resources` from manifest.
   - Learned that webpack resolves imports, all code is packed into final bundle. Made my service_worker file import `@inboxsdk/core/background.js`, and so it still injects `pageWorld` and allows InboxSDK api to work, while running my service worker logic.
-- Can no longer integrate the Google API client libraries (no cloud one for JS, and the client library must be remotely loaded, so it's incompatible with v3 manifest. Switching to raw HTTP requests.
+- Can no longer integrate the Google API client libraries (no cloud one for JS, and the client library must be remotely loaded, so it's incompatible with v3 manifest). Switching to raw HTTP requests.
 - Needed to enable Gmail api for my developer account on my [console](https://console.cloud.google.com/apis/credentials) and also add scopes for what permissions I can do. Using raw HTTP requests means I should handle OAuth 2.0 myself, relied on the [tutorial](https://developers.google.com/identity/protocols/oauth2/javascript-implicit-flow) and [playground](https://developers.google.com/oauthplayground/).
+- Service workers do not have direct access to the window object, so I need to pass messages to content script to redirect for OAuth and retrieve access token.
+
 
 ## 2023-09-04
 
