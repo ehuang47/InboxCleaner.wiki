@@ -12,6 +12,7 @@
   - Needed to adjust `webpack.common.js` so that CopyWebpackPlugin copies any image assets to the `/dist` folder, which is used for `Load unpacked` button. Still wondering how to incorporate my service worker, and whether I need inboxsdk's `pageWorld` and `background` scripts.
   - Added `scripting` permission for `background` to inject `pageWorld.js`, which seems to have the core inboxsdk code.
   - Moving all content/service worker scripts and helpers into `/src`, since webpack bundles things nicely. Removing `web_accessible_resources` from manifest.
+  - I have no idea how webpack can combine 50k lines of code into the final content.js bundle. I want to do the same with my service_worker and their background script... maybe have manifest load 2 separate files?
 
 ## 2023-09-04
 
