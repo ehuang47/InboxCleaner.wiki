@@ -2,13 +2,16 @@
 
 - Updating error handling to use try-catch for async-await style, rather than .catch()
 - Moved documentation to the github wiki
-- Migrated to modularized js files, which requires specific import handling for content script and service workers
+- Dev workflow: Getting into the habit of making code changes > clicking `Update` in chrome://extensions, and reloading the Gmail page to see new results. Then look at `Inspect views service worker` link to read console from service worker script.
+- Updating `content_security_policy` because we're not allowed to load/execute remote libraries/scripts, like GAPI. Must include in the extension bundle. Still figuring out the keys `extension_pages` and `sandbox`, and how to use things like `script-src` vs `object-src` vs `default-src` vs `worker-src`. 
+- Removed `inboxsdk.js` from `content_scripts` in manifest because it would load and do unsafe eval calls.
+- **WITHOUT WEBPACK** Migrated to modularized js files, which requires specific import handling for content script and service workers
   - Content script needs dynamic import() & `web_accessible_resources` key in `manifest.json`. [Source](https://stackoverflow.com/questions/48104433/how-to-import-es6-modules-in-content-script-for-chrome-extension)
   - Service worker doesn't allow dynamic import due to potential offline loading, so it must use es6 `import` (which hides errors and only says `Service worker registration failed` ) or a synchronous `importScripts()` method. I create a wrapper try-catch with `importScripts()` for error handling. [Source 1](https://stackoverflow.com/questions/66406672/how-do-i-import-scripts-into-a-service-worker-using-chrome-extension-manifest-ve/66408379#66408379) [Source 2](https://groups.google.com/a/chromium.org/g/chromium-extensions/c/lLb3EJzjw0o?pli=1)
-- Updating `content_security_policy` because we're not allowed to load/execute remote libraries/scripts, like GAPI. Must include in the extension bundle. Still figuring out the keys `extension_pages` and `sandbox`, and how to use things like `script-src` vs `object-src` vs `default-src` vs `worker-src`. 
-- Removed `inboxsdk.js` from `content_scripts` in manifest because it would load and do unsafe eval calls. Also getting into the habit of making code changes > clicking `Update` in chrome://extensions, and reloading the Gmail page to see new results. Then look at `Inspect views
-service worker` link to read console from service worker script.
-- Attempting to use InboxSDK's v3 compatible setup, where it is installed as an NPM package. Requires npm and webpack setup. [Source 1](https://github.com/InboxSDK/InboxSDK) [Source 2](https://github.com/InboxSDK/hello-world) [Explanation](https://groups.google.com/g/inboxsdk/c/MAT_zImFu5I/m/N_7nDojRAgAJ)
+- Incorporated InboxSDK's v3 compatible setup, where it is installed as an NPM package. Requires npm and webpack setup. [Source 1](https://github.com/InboxSDK/InboxSDK) [Source 2](https://github.com/InboxSDK/hello-world) [Explanation](https://groups.google.com/g/inboxsdk/c/MAT_zImFu5I/m/N_7nDojRAgAJ)
+  - Needed to adjust `webpack.common.js` so that CopyWebpackPlugin copies any image assets to the `/dist` folder, which is used for `Load unpacked` button. Still wondering how to incorporate my service worker, and whether I need inboxsdk's `pageWorld` and `background` scripts.
+  - Added `scripting` permission for `background` to inject `pageWorld.js`, which seems to have the core inboxsdk code.
+  - Moving all content/service worker scripts and helpers into `/src`, since webpack bundles things nicely. Removing `web_accessible_resources` from manifest.
 
 ## 2023-09-04
 
