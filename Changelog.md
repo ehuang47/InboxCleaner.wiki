@@ -1,6 +1,11 @@
 ## 2023-09-05
 
 - Updating error handling to use try-catch for async-await style, rather than .catch()
+- Moved documentation to the github wiki
+- Migrated to modularized js files, which requires specific import handling for content script and service workers
+  - Content script needs dynamic import() & `web_accessible_resources` key in `manifest.json`. [Source](https://stackoverflow.com/questions/48104433/how-to-import-es6-modules-in-content-script-for-chrome-extension)
+  - Service worker doesn't allow dynamic import due to potential offline loading, so it must use es6 `import` (which hides errors), so i create a wrapper that does synchronous `importScripts()` for error handling. [Source 1](https://stackoverflow.com/questions/66406672/how-do-i-import-scripts-into-a-service-worker-using-chrome-extension-manifest-ve/66408379#66408379) [Source 2](https://groups.google.com/a/chromium.org/g/chromium-extensions/c/lLb3EJzjw0o?pli=1)
+- Updating `content_security_policy` because we're not allowed to load/execute remote libraries/scripts, like GAPI. Must include in the extension bundle. Still figuring out the keys `extension_pages` and `sandbox`, and how to use things like `script-src` vs `object-src` vs `default-src` vs `worker-src`. 
 
 ## 2023-09-04
 
@@ -9,7 +14,8 @@
   - Getting rid of any global variables and scoping them within functions
   - Taking out any functions related to emails, thread parsing to `EmailService.js`
     - Had to update their parameters because they were impure and updated global variables
-- Migrating from long-lived port connection to one-time messaging because service_workers should not add listeners in callbacks/promises.
+- Migrating from long-lived port connection to one-time messaging because service_workers should not add listeners in callbacks/promises. [Source](https://developer.chrome.com/docs/extensions/migrating/to-service-workers/#register-listeners)
+  - May potentially move back, if I can figure out service worker message passing with `postMessage`. [Source](https://developer.mozilla.org/docs/Web/API/ServiceWorkerGlobalScope/message_event)
 - Moved string constants to a constants file
 - Switching more code to promise and async-await style
 - Updating "global variables" style to use chrome storage because service workers are ephemeral
