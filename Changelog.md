@@ -8,6 +8,7 @@
 - Updating `content_security_policy` because we're not allowed to load/execute remote libraries/scripts, like GAPI. Must include in the extension bundle. Still figuring out the keys `extension_pages` and `sandbox`, and how to use things like `script-src` vs `object-src` vs `default-src` vs `worker-src`. 
 - Removed `inboxsdk.js` from `content_scripts` in manifest because it would load and do unsafe eval calls. Also getting into the habit of making code changes > clicking `Update` in chrome://extensions, and reloading the Gmail page to see new results. Then look at `Inspect views
 service worker` link to read console from service worker script.
+- Attempting to use InboxSDK's v3 compatible setup, where it is installed as an NPM package. Requires npm and webpack setup. [Source 1](https://github.com/InboxSDK/InboxSDK) [Source 2](https://github.com/InboxSDK/hello-world) [Explanation](https://groups.google.com/g/inboxsdk/c/MAT_zImFu5I/m/N_7nDojRAgAJ)
 
 ## 2023-09-04
 
