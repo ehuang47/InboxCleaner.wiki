@@ -23,6 +23,7 @@
     - Had to update their parameters because they were impure and updated global variables
 - Migrating from long-lived port connection to one-time messaging because service_workers should not add listeners in callbacks/promises. [Source](https://developer.chrome.com/docs/extensions/migrating/to-service-workers/#register-listeners)
   - May potentially move back, if I can figure out service worker message passing with `postMessage`. [Source](https://developer.mozilla.org/docs/Web/API/ServiceWorkerGlobalScope/message_event)
+  - Might not work though, since web service worker isnt registered like extension service worker. [Source](https://developer.chrome.com/docs/extensions/mv3/service_workers/basics/#register)
 - Moved string constants to a constants file
 - Switching more code to promise and async-await style
 - Updating "global variables" style to read from and update `chrome.storage` because service workers are ephemeral
