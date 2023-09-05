@@ -1,10 +1,3 @@
-## Contents
-
-- [Content Scripts](#content)
-  - [content.js](#contentjs)
-- [Background Scripts](#background)
-  - [EmailService.js](#emailservicejs)
-
 ## Content Scripts
 
 ### content.js
