@@ -18,7 +18,7 @@
   - May potentially move back, if I can figure out service worker message passing with `postMessage`. [Source](https://developer.mozilla.org/docs/Web/API/ServiceWorkerGlobalScope/message_event)
 - Moved string constants to a constants file
 - Switching more code to promise and async-await style
-- Updating "global variables" style to use chrome storage because service workers are ephemeral
+- Updating "global variables" style to read from and update `chrome.storage` because service workers are ephemeral
 
 ## 2021-12-22
 
