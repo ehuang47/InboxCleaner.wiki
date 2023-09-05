@@ -13,6 +13,7 @@
   - Added `scripting` permission for `background` to inject `pageWorld.js`, which seems to have the core inboxsdk code.
   - Moving all content/service worker scripts and helpers into `/src`, since webpack bundles things nicely. Removing `web_accessible_resources` from manifest.
   - Learned that webpack resolves imports, all code is packed into final bundle. Made my service_worker file import `@inboxsdk/core/background.js`, and so it still injects `pageWorld` and allows InboxSDK api to work, while running my service worker logic.
+- Moving onto integrating GAPI client. There's Google Cloud library, Client library, and raw HTTP requests. No cloud library exists for JS, there's the client library for plain JS and Node.js, but it seems like I cannot just download @googleapis/gmail and import/bundle it with the service worker...
 
 ## 2023-09-04
 
