@@ -1,7 +1,9 @@
 ## 2023-09-07
 
 - While working more on my AuthService and separating auth setup into their own functions, I realized how messy my message passing can be with lack of typing & structure, and the code isn't self-documenting in terms of whether the constants are for messages or for storage keys. Will refactor into typescript + static classes + message creators.
-- Running into bugs with sendMessage, the awaited result is undefined...
+- Running into bugs with sendMessage, the awaited result was undefined because of my async runtime.onMessage listener. I instead need to use a regular callback that returns true, and inside, call some async wrapper with the handler logic. 
+- Bug: redirect on gmail load and immediate redirect url back here, as if i had a token already? or it's a malformed redirect url
+
 
 ## 2023-09-05
 
