@@ -1,3 +1,8 @@
+## 2023-09-07
+
+- While working more on my AuthService and separating auth setup into their own functions, I realized how messy my message passing can be with lack of typing & structure, and the code isn't self-documenting in terms of whether the constants are for messages or for storage keys. Will refactor into typescript + static classes + message creators.
+- Running into bugs with sendMessage, the awaited result is undefined...
+
 ## 2023-09-05
 
 - Updating error handling to use try-catch for async-await style, rather than .catch()
