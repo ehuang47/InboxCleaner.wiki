@@ -1,10 +1,14 @@
+## 2023-09-08
+
+- Bug: Trying to redirect to google's OAuth server caused `error 400 "response_type" required`, mainly because my redirect_uri param contained a hash "#inbox", ruining the entire url. 
+- Bug: `redirect_uri_mismatch`, because my google dev console's client ID was for type chrome extension, and it does not allow any options to specify a list of authorized redirect urls. Creating a new one for "web application" solves the issue. [Source](https://stackoverflow.com/questions/11485271/google-oauth-2-authorization-error-redirect-uri-mismatch) 
+- Bug: If all is good, my extension still hasn't been verified, so users get a warning before clicking the redirect, `Google hasn’t verified this app`.
+- Note: We cannot view an extensions `chrome.storage` in devtools like we do localStorage, so one alternative is to use the background page's (service worker) console and enter `chrome.storage.local.get(console.log)`.
+
 ## 2023-09-07
 
 - While working more on my AuthService and separating auth setup into their own functions, I realized how messy my message passing can be with lack of typing & structure, and the code isn't self-documenting in terms of whether the constants are for messages or for storage keys. Will refactor into typescript + static classes + message creators.
 - Running into bugs with sendMessage, the awaited result was undefined because of my async runtime.onMessage listener. I instead need to use a regular callback that returns true, and inside, call some async wrapper with the handler logic. 
-- Bug: Trying to redirect to google's OAuth server caused `error 400 "response_type" required`, mainly because my redirect_uri param contained a hash "#inbox", ruining the entire url. 
-- Bug: `redirect_uri_mismatch`, because my google dev console's client ID was for type chrome extension, and it does not allow any options to specify a list of authorized redirect urls. Creating a new one for "web application" solves the issue. [Source](https://stackoverflow.com/questions/11485271/google-oauth-2-authorization-error-redirect-uri-mismatch) 
-- Bug: If all is good, my extension still hasn't been verified, so users get a warning before clicking the redirect, `Google hasn’t verified this app`.
 
 
 ## 2023-09-05
