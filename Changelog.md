@@ -1,3 +1,8 @@
+## 2023-09-10
+
+- Added auth token expiration checking prior to redirecting to Google OAuth server.
+- Bugfix: When our token is expired, it tries to redirect to the oauth server, but content script's `window.location.hash` is just the redirect url, and is missing the access token. Is it because it already redirected? But, the service worker can find the token in `sender.url`, from which I just extract the hash myself.
+
 ## 2023-09-08
 
 - Bugfix: Trying to redirect to google's OAuth server caused `error 400 "response_type" required`, mainly because my redirect_uri param contained a hash "#inbox", ruining the entire url. 
