@@ -1,3 +1,18 @@
+## 2023-09-10
+
+- Came across workona notes on the extension from a while back, updating the list of issues
+- Failed links
+  - noreply-maps-timeline@google.com
+  - noreply@em.overwatchleague.com
+  - retail_survey@feedback-vanguard.com
+  - news@e.cottonon.com
+  - email@swagbucksemail.com
+  - newsletter@reliablerxpharmacyemail.com
+  - email@engage.windows.com
+  - fortnite@epicgames.com
+- Issues
+  - not auto-deleting unless i want extra gmail permissions, or i apply for >15k quota
+
 ## 2023-09-09
 
 - Added auth token expiration checking prior to redirecting to Google OAuth server.
