@@ -2,7 +2,7 @@
 
 - Added auth token expiration checking prior to redirecting to Google OAuth server.
 - Bugfix: When our token is expired, it tries to redirect to the oauth server, but content script's `window.location.hash` is just our redirected url for gmail, excluding the access token. Is it because we are too late? And somehow, the service worker can find the token in `sender.url`, so for now, I just extract the hash myself via `new URL()`.
-- Bugfix: After switching from gapi-based APIs to raw http with fetch + including tokens, I get `blocked by CORS policy. No 'Access-Control-Allow-Origin' header is present on the requested resource. If an opaque response serves your needs, set the request's mode to 'no-cors' to fetch the resource with CORS disabled. Also plan to add axios for interceptor + json decoding.
+- Bugfix: After switching from gapi-based APIs to raw http with fetch + including tokens, I get `blocked by CORS policy. No 'Access-Control-Allow-Origin' header is present on the requested resource. If an opaque response serves your needs, set the request's mode to 'no-cors' to fetch the resource with CORS disabled.` Also plan to add axios for interceptor + json decoding.
 
 ## 2023-09-08
 
