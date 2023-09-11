@@ -13,7 +13,8 @@
 - Issues
   - not auto-deleting unless i want extra gmail permissions, or i apply for >15k quota
 - Switching from appending access token through query param, to an Authorization HTTP header Bearer value because query strings tend to be visible in server logs.
-- Bugfix: Currently, the OAuth process begins when loading the page, as long as there's no token. Instead, switch to doing it lazily or as needed, so add some middleware code that checks for a token before doing operation, and if fails, then it triggers the auth process. This means we only need to redirect to OAuth server when user actually wants to use our feature, and they don't already have auth token.
+- Bug: Currently, the OAuth process begins when loading the page, as long as there's no token. Instead, switch to doing it lazily or as needed, so add some middleware code that checks for a token before doing operation, and if fails, then it triggers the auth process. This means we only need to redirect to OAuth server when user actually wants to use our feature, and they don't already have auth token.
+- Bug: Refreshing the page, redirecting through OAuth, verifying, and redirecting back to gmail does not re-execute the code to inject sdk components into the DOM.
 
 ## 2023-09-09
 
