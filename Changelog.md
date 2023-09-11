@@ -1,3 +1,7 @@
+## 2023-09-11
+
+- Everything works as expected, but currently wondering if I can simplify my OAuth2 process via chrome.identity api. Currently getting issues, `Unchecked runtime.lastError: OAuth2 request failed: Service responded with error: 'bad client id: 142584390652-mue36fi88oto69q6a1nr9891udikaqrh.apps.googleusercontent.com'`. Referring to these sources to help: [Source1](https://developer.chrome.com/docs/extensions/mv3/tut_oauth/) [Source2](https://stackoverflow.com/questions/24987951/chrome-identity-getauthtoken-returning-bad-client-id-0-error)
+
 ## 2023-09-10
 
 - Came across workona notes on the extension from a while back, updating the list of issues
