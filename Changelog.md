@@ -16,6 +16,7 @@
 - Bug: Currently, the OAuth process begins when loading the page, as long as there's no token. Instead, switch to doing it lazily or as needed, so add some middleware code that checks for a token before doing operation, and if fails, then it triggers the auth process. This means we only need to redirect to OAuth server when user actually wants to use our feature, and they don't already have auth token. Will cause another issue: the browser takes care of redirects, so we should have some script be executed on each page load to parse the url for any possible access token. We might not be able to rely on sending a message and having the service worker access the `sender.url`. Refer to the bottom code [snippet](https://developers.google.com/identity/protocols/oauth2/javascript-implicit-flow).
 - Bug: Manually clearing chrome.storage or token expiration, refreshing the page, redirecting through OAuth, verifying, and redirecting back to gmail does not re-execute the code to inject sdk components into the DOM. Confirmed that the entire auth setup code runs fine.
   - Is it related to: `An iframe which has both allow-scripts and allow-same-origin for its sandbox attribute can escape its sandboxing.`?
+  - Might not be. I think it's fixed by just having the service worker sendResponse(), preventing content script from hanging.
 - Bugfix: Unable to query google api because I was doing url + urlSearchParams, which does not include the `?`. I need to compose my own string for it to be a proper url with query params. 
 
 ## 2023-09-09
