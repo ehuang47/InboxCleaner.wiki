@@ -12,6 +12,7 @@
   - fortnite@epicgames.com
 - Issues
   - not auto-deleting unless i want extra gmail permissions, or i apply for >15k quota
+- Switching from appending access token through query param, to an Authorization HTTP header Bearer value because query strings tend to be visible in server logs.
 
 ## 2023-09-09
 
