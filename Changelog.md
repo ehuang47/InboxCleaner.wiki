@@ -13,7 +13,7 @@
 - Issues
   - not auto-deleting unless i want extra gmail permissions, or i apply for >15k quota
 - Switching from appending access token through query param, to an Authorization HTTP header Bearer value because query strings tend to be visible in server logs.
-- Bugfix: When you redirect to OAuth server, but they don't verify (either leave page or something), there's currently no way to prompt the user again to verify permissions. To fix it, we have some middleware code that checks for a token before doing operation, and if fails, then it triggers the auth process.
+- Bugfix: Currently, the OAuth process begins when loading the page, as long as there's no token. Instead, switch to doing it lazily or as needed, so add some middleware code that checks for a token before doing operation, and if fails, then it triggers the auth process. This means we only need to redirect to OAuth server when user actually wants to use our feature, and they don't already have auth token.
 
 ## 2023-09-09
 
