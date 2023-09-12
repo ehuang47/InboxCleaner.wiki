@@ -10,7 +10,7 @@
   },
 ```
 - Refactored majority of thread parsing code into singleton services, loggers, daos, and util functions for anything private or abstracted.
-- Issues with DOMParser not being accessible in service_workers (v3) due to not having DOM access. Switching to offscreen documents for limited chrome.runtime API usage. Added `offscreen` permissions to manifest. Could not have 1 html file and inline script, it violated `script-src: self` security reasons and required some hash or nonce. Instead, I created a separate external script and linked it to html, and moved my `getUnsubLinkFromHtml` function to the script because it required DOM apis.
+- Issues with DOMParser not being accessible in service_workers (v3) due to not having DOM access. Switching to offscreen documents for limited chrome.runtime API usage. Added `offscreen` permissions to manifest. Could not have 1 html file and inline script, it violated `script-src: self` security reasons and required some hash or nonce. Instead, I created a separate external script and linked it to html, and moved my `getUnsubLinkFromHtml` function to the script because it required DOM apis. [Source](https://stackoverflow.com/questions/68964543/chrome-extension-domparser-is-not-defined-with-manifest-v3)
 - Bug: `undefined is not iterable`, whenever I'm re-syncing when I already have subscription list
 
 
