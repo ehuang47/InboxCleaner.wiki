@@ -2,12 +2,14 @@
 
 - Everything works as expected, but I'm manually setting up the OAuth2 workflow. Switched to use chrome.identity, as recommended. Fixed the issue, `Unchecked runtime.lastError: OAuth2 request failed: Service responded with error: 'bad client id: 142584390652-mue36fi88oto69q6a1nr9891udikaqrh.apps.googleusercontent.com'`. I referred to these sources to help create a consistent extension ID, after paying for the chrome dev account $5 signup fee. [Source1](https://developer.chrome.com/docs/extensions/mv3/tut_oauth/) [Source1.5](https://developer.chrome.com/docs/apps/app_identity/#how) [Source2](https://stackoverflow.com/questions/24987951/chrome-identity-getauthtoken-returning-bad-client-id-0-error) [Source3](https://stackoverflow.com/questions/21497781/how-to-change-chrome-packaged-app-id-or-why-do-we-need-key-field-in-the-manifest/21500707#21500707)
 - View currently cached tokens at `chrome://identity-internals/`.
-- Updating manifest.json, removing this still works, not sure what it does. It did fix my issue of not being able to access DOMParser though...?
+- Updating manifest.json, removing this still works, not sure what it does. though...?
 ```
   "content_security_policy": {
     "extension_pages": "script-src 'self'; object-src 'self'"
   },
 ```
+- Refactored majority of thread parsing code into singleton services, loggers, daos, and util functions for anything private or abstracted.
+- Issues with DOMParser not being accessible in service_workers (v3) due to not having DOM access. Switching to offscreen documents for limited chrome.runtime API usage.
 
 
 ## 2023-09-10
