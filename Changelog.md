@@ -9,7 +9,7 @@
   },
 ```
 - Refactored majority of thread parsing code into singleton services, loggers, daos, and util functions for anything private or abstracted.
-- Issues with DOMParser not being accessible in service_workers (v3) due to not having DOM access. Switching to offscreen documents for limited chrome.runtime API usage.
+- Issues with DOMParser not being accessible in service_workers (v3) due to not having DOM access. Switching to offscreen documents for limited chrome.runtime API usage. Added `offscreen` permissions to manifest. Could not have 1 html file and inline script, it violated `script-src: self` security reasons and required some hash or nonce. Instead, I created a separate external script and linked it to html.
 
 
 ## 2023-09-10
