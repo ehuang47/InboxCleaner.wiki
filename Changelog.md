@@ -6,7 +6,7 @@
   - [Making axios compatible using fetch adapter](https://stackoverflow.com/questions/66305856/typeerror-adapter-is-not-a-function-error-when-using-axios-and-webpack-in-chrom/70206333#70206333) with [repo](https://github.com/vespaiach/axios-fetch-adapter)
   - `isStandardBrowserEnv` paths: [axios v0.27.2](https://github.com/axios/axios/blob/v0.x/lib/utils.js) vs [axios v1.x](https://github.com/search?q=repo%3Aaxios%2Faxios%20isStandardBrowserEnv&type=code)
   - [`import default` in order to access export default { a, b, c }](https://stackoverflow.com/questions/74812205/whats-causing-export-default-imported-as-axios-was-not-found-in-axios)
-- Note: Make more use of `console.trace()` whenever errors are thrown. So very helpful.
+- Note: Make more use of `console.trace()` for error stack trace logging? I still feel like console.log is more specific though.
 
 ## 2023-09-11
 
