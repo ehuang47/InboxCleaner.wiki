@@ -4,7 +4,7 @@
 - Bugfix: As of 9/14/23, axios is at v1.5, and the fetch adapter was written two years ago, requiring axios v0.27.2. The source code changed, the axios export paths were remapped to start with `/unsafe`, and `isStandardBrowserEnv` moved to another file. Luckily, the fetch adapter is all one file, so for now, I can copy paste the code and use the updated script with the proper paths. I also needed to change the way imports were made
   - [Unable to use axios in service worker](https://github.com/axios/axios/issues/4458)
   - [Making axios compatible using fetch adapter](https://stackoverflow.com/questions/66305856/typeerror-adapter-is-not-a-function-error-when-using-axios-and-webpack-in-chrom/70206333#70206333)
-  - [0.27.2](https://github.com/axios/axios/blob/v0.x/lib/utils.js) [1.x](https://github.com/search?q=repo%3Aaxios%2Faxios%20isStandardBrowserEnv&type=code)
+  - `isStandardBrowserEnv` paths: [axios v0.27.2](https://github.com/axios/axios/blob/v0.x/lib/utils.js) vs [axios v1.x](https://github.com/search?q=repo%3Aaxios%2Faxios%20isStandardBrowserEnv&type=code)
   - [`import default` in order to access export default { a, b, c }](https://stackoverflow.com/questions/74812205/whats-causing-export-default-imported-as-axios-was-not-found-in-axios)
 - Note: Make more use of `console.trace()` whenever errors are thrown. So very helpful.
 
