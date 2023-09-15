@@ -1,3 +1,7 @@
+## 2023-09-14
+
+- Switching from fetch to axios with req/res interceptors in the service worker for my API requests simplifies a lot of code. New issue: in the browser, axios tries to use an adapter to XHR. XHR is not accessible in service_workers, hence `Adapter xhr is not supported by the environment`. Using a fetch adapter to make it work [tool](https://www.npmjs.com/package/@vespaiach/axios-fetch-adapter) to make it use fetch requests.
+
 ## 2023-09-11
 
 - Everything works as expected, but I'm manually setting up the OAuth2 workflow. Switched to use chrome.identity, as recommended. Fixed the issue, `Unchecked runtime.lastError: OAuth2 request failed: Service responded with error: 'bad client id: 142584390652-mue36fi88oto69q6a1nr9891udikaqrh.apps.googleusercontent.com'`. I referred to these sources to help create a consistent extension ID, after paying for the chrome dev account $5 signup fee. [Source1](https://developer.chrome.com/docs/extensions/mv3/tut_oauth/) [Source1.5](https://developer.chrome.com/docs/apps/app_identity/#how) [Source2](https://stackoverflow.com/questions/24987951/chrome-identity-getauthtoken-returning-bad-client-id-0-error) [Source3](https://stackoverflow.com/questions/21497781/how-to-change-chrome-packaged-app-id-or-why-do-we-need-key-field-in-the-manifest/21500707#21500707)
