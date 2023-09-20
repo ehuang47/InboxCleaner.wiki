@@ -1,3 +1,8 @@
+## 2023-09-19
+
+- Refactoring: deleted unused code for setup OAuth2.0 on my own, changed the thread parsing data to one chained .then, updating axios timeout to 5s because loading requests takes some time
+- Instead of reloading when content script receives updated subscriber message, run the reset function and UI init code.
+
 ## 2023-09-14
 
 - Switching from fetch to axios with req/res interceptors in the service worker for my API requests simplifies a lot of code. New issue: in the browser, axios tries to use an adapter to XHR. XHR is not accessible in service_workers, hence `Adapter xhr is not supported by the environment`. Using a fetch adapter to make it work [tool](https://www.npmjs.com/package/@vespaiach/axios-fetch-adapter) to make it use fetch requests.
