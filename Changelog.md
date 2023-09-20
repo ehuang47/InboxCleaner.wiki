@@ -1,7 +1,8 @@
 ## 2023-09-19
 
 - Refactoring: deleted unused code for setup OAuth2.0 on my own, changed the thread parsing data to one chained .then, updating axios timeout to 5s because loading requests takes some time
-- Instead of reloading when content script receives updated subscriber message, run the reset function and UI init code.
+- Instead of reloading when content script receives updated subscriber message, run the reset function and UI init code. Makes use of section view's remove method.
+- Working on creating a custom list route + nav menu heading, to be under Inbox, which says "Subscriptions". UI will basically mimic the inbox seamlessly.
 
 ## 2023-09-14
 
