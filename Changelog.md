@@ -1,3 +1,8 @@
+## 2023-09-20
+
+- CustomListRoutes don't work, they require you to have actual email message/thread IDs to generate the list. Documentation was vague, refer to [github examples](https://github.com/InboxSDK/InboxSDK/blob/main/examples/nav-menu/content.js) on how to use the API.
+- Migrating to raw HTML/CSS/JS UI.
+
 ## 2023-09-19
 
 - Refactoring: deleted unused code for setup OAuth2.0 on my own, changed the thread parsing data to one chained .then, updating axios timeout to 5s because loading requests takes some time
