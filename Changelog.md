@@ -1,7 +1,8 @@
 ## 2023-09-20
 
 - CustomListRoutes don't work, they require you to have actual email message/thread IDs to generate the list. Documentation was vague, refer to [github examples](https://github.com/InboxSDK/InboxSDK/blob/main/examples/nav-menu/content.js) on how to use the API.
-- Migrating to raw HTML/CSS/JS UI.
+- Migrating to raw HTML/CSS/JS UI. Not sure how to go about adding custom css and classnames, all through JS, or to load my own stylesheets.
+- Adding new icons for subscriptions and extension logo. Using flaticons, sources linked in readme
 
 ## 2023-09-19
 
