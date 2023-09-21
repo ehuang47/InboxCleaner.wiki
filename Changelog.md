@@ -7,7 +7,8 @@
 - Hesitating on keeping top-level references to the inboxsdk views, to access them when page needs to update. For now it's ok?
 - Using inboxsdk's ButterBar for easy display of notifications for when syncing emails and successfully loading them. Errors are not notified atm. Widget seems intrusive, I don't need it atm.
 - Auto-searching feature: had trouble creating and dispatching my custom keyboard event for pressing enter, which didn't trigger the search. Instead, I just loop through that search form's elements, which will populate the input field first, then click the search button.
-
+- Had to fix duplication of subscription tags on thread previews, because I did not remove the handler it's registered with.
+- Adding delete subscription feature was really simple, styling was harder.
 
 ## 2023-09-19
 
