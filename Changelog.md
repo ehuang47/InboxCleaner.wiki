@@ -9,6 +9,7 @@
 - Auto-searching feature: had trouble creating and dispatching my custom keyboard event for pressing enter, which didn't trigger the search. Instead, I just loop through that search form's elements, which will populate the input field first, then click the search button.
 - Had to fix duplication of subscription tags on thread previews, because I did not remove the handler it's registered with.
 - Adding delete subscription feature was really simple, styling was harder.
+- Clicking the container of the trash icon would delete because it has the name, but clicking anything within it would not delete. Is there an easy fix to this?
 
 ## 2023-09-19
 
