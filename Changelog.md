@@ -5,6 +5,7 @@
 - Adding new icons for subscriptions and extension logo. Using flaticons, sources linked in readme
 - Creating separate functions to load UI components like buttons, separating renderUI logic into sub count vs page contents.
 - Hesitating on keeping top-level references to the inboxsdk views, to access them when page needs to update. For now it's ok?
+- Using inboxsdk's ButterBar for easy display of notifications for when syncing emails and successfully loading them. Errors are not notified atm. Widget seems intrusive, I don't need it atm.
 
 ## 2023-09-19
 
