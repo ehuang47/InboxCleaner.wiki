@@ -6,6 +6,8 @@
 - Creating separate functions to load UI components like buttons, separating renderUI logic into sub count vs page contents.
 - Hesitating on keeping top-level references to the inboxsdk views, to access them when page needs to update. For now it's ok?
 - Using inboxsdk's ButterBar for easy display of notifications for when syncing emails and successfully loading them. Errors are not notified atm. Widget seems intrusive, I don't need it atm.
+- Auto-searching feature: had trouble creating and dispatching my custom keyboard event for pressing enter, which didn't trigger the search. Instead, I just loop through that search form's elements, which will populate the input field first, then click the search button.
+
 
 ## 2023-09-19
 
