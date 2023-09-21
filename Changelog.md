@@ -1,7 +1,7 @@
 ## 2023-09-20
 
 - CustomListRoutes don't work, they require you to have actual email message/thread IDs to generate the list. Documentation was vague, refer to [github examples](https://github.com/InboxSDK/InboxSDK/blob/main/examples/nav-menu/content.js) on how to use the API.
-- Migrating to raw HTML/CSS/JS UI for generating the subscription list page. Not sure how to go about adding custom css/classnames with my own stylesheets.
+- Migrating to raw HTML/CSS/JS UI for generating the subscription list page. Easily added custom css with my own stylesheets by linking through manifest.json's `content_scripts` property array.
 - Adding new icons for subscriptions and extension logo. Using flaticons, sources linked in readme
 - Creating separate functions to load UI components like buttons, separating renderUI logic into sub count vs page contents.
 - Hesitating on keeping top-level references to the inboxsdk views, to access them when page needs to update. For now it's ok?
