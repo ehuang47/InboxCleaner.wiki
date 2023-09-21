@@ -10,7 +10,7 @@
 - Had to fix duplication of subscription tags on thread previews, because I did not remove the handler it's registered with.
 - Adding delete subscription feature was really simple, styling was harder.
 - Clicking the container of the trash icon would delete because it has the name, but clicking anything within it would not delete. Is there a way to simplify this by making the container overlay? But I still want its background to change color when hovering.
-- Bug: clicking on the checkbox itself doesn't trigger the check, but clicking around it is fine (even though they all have same name).
+- Bugfix: clicking on the checkbox itself did not seem to trigger the check. What really happened was it would properly check the box, but the event bubbles up to my event listener that will check it again programmatically, undoing the default behavior. Fixed by checking for the event target being an input.
 - Intended feature that I mistook as a bug: when syncing, it tracks the timestamp. If in the future, you decide to sync again, it will stop checking when it comes across an email whose timestamp is later than the time you synced. This prevents unnecessary scanning.
 
 ## 2023-09-19
