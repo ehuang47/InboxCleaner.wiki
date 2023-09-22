@@ -1,3 +1,8 @@
+## 2023-09-21
+
+- Set up the code for trashing threads, updating permissions for the extension to .modify, which is a bit less than being able to permanently delete threads.
+- Bugfix: axios response interceptor used the wrong variable "error" instead of e.
+
 ## 2023-09-20
 
 - CustomListRoutes don't work, they require you to have actual email message/thread IDs to generate the list. Documentation was vague, refer to [github examples](https://github.com/InboxSDK/InboxSDK/blob/main/examples/nav-menu/content.js) on how to use the API.
