@@ -2,6 +2,7 @@
 
 - Set up the code for trashing threads, updating permissions for the extension to .modify, which is a bit less than being able to permanently delete threads.
 - Bugfix: axios response interceptor used the wrong variable "error" instead of e.
+- Bug?: rate limit exceeded, so queries result in errors. View the logged axios.data error messages and reasons for more details. Also, click service worker dev tools network tab and double click the failed request to open JSON information. For some reason, a request is unauthorized?
 
 ## 2023-09-20
 
