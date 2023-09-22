@@ -2,7 +2,7 @@
 
 - Set up the code for trashing threads, updating permissions for the extension to .modify, which is a bit less than being able to permanently delete threads.
 - Bugfix: axios response interceptor used the wrong variable "error" instead of e.
-- Bug?: [rate limit exceeded](https://developers.google.com/gmail/api/guides/handle-errors#:~:text=An%20error%20403%20occurs%20when,The%20daily%20limit%20was%20exceeded.), so queries result in errors. View the logged axios.data error messages and reasons for more details. Also, click service worker dev tools network tab and double click the failed request to open JSON information. For some reason, a request is unauthorized?
+- Bug?: [rate limit exceeded](https://developers.google.com/gmail/api/guides/handle-errors#:~:text=An%20error%20403%20occurs%20when,The%20daily%20limit%20was%20exceeded.), so queries result in errors. View the logged axios.data error messages and reasons for more details. Also, click service worker dev tools network tab and double click the failed request to open JSON information. For some reason, a request is unauthorized? Either way, after 2500 thread requests, it hits the query limit.
 
 ## 2023-09-20
 
