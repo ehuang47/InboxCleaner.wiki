@@ -1,3 +1,7 @@
+## 2023-09-24
+
+- Adding custom axios configurations [ref](https://stackoverflow.com/questions/56074531/how-to-retry-5xx-requests-using-axios) to retry requests after 1 second, which hopefully throttles the request rate.
+
 ## 2023-09-21
 
 - Set up the code for trashing threads, updating permissions for the extension to .modify, which is a bit less than being able to permanently delete threads.
