@@ -7,7 +7,9 @@
 - Refactored log messages to go through the logger, so it can be turned on/off through the env file.
 - Added stylistic changes to make buttons match google's style
 - Fixing loading & error handling between content script and service worker to properly notify users via inboxsdk butterbar
-- Able to mass-trash threads, adding total thread count for better visibility
+- Able to mass-trash threads, adding total thread count for better visibility. Issue? Moving to trash does not update the subscription count of how many there are.
+- Forgot to update `manifest.json` after changing permissions to let me move to trash. Should figure out how to manually reset this for testing purpose.
+- Reached query rate limit and got timed out for ~20 minutes after 130k requests. Does batching help reduce this?
 
 ## 2023-09-21
 
