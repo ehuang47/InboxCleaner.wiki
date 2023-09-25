@@ -3,6 +3,11 @@
 - Adding custom axios configurations [ref](https://stackoverflow.com/questions/56074531/how-to-retry-5xx-requests-using-axios) to retry requests after 1 second, which hopefully throttles the request rate.
 - Rate limit exceeded was fixed by [exponential backoff](https://developers.google.com/gmail/api/guides/handle-errors#exponential-backoff), using up to 5 retried requests for 3000 queries, which took 1.169 minutes.
 - Bugfix: `chrome.tabs.query` could not find the active tab if querying after syncing all threads, not sure why.
+- Added a method to retrieve the user's profile so I can dynamically request all threads based on their total mailbox size
+- Refactored log messages to go through the logger, so it can be turned on/off through the env file.
+- Added stylistic changes to make buttons match google's style
+- Fixing loading & error handling between content script and service worker to properly notify users via inboxsdk butterbar
+- Able to mass-trash threads, adding total thread count for better visibility
 
 ## 2023-09-21
 
