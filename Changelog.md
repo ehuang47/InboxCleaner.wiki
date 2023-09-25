@@ -1,7 +1,7 @@
 ## 2023-09-24
 
 - Adding custom axios configurations [ref](https://stackoverflow.com/questions/56074531/how-to-retry-5xx-requests-using-axios) to retry requests after 1 second, which hopefully throttles the request rate.
-- New rate error: Quota exceeded for quota metric 'Queries' and limit 'Queries per minute per user', reaching 19k per minute when the standard is 15k.
+- Rate limit exceeded was fixed by [exponential backoff](https://developers.google.com/gmail/api/guides/handle-errors#exponential-backoff), using up to 5 retried requests for 3000 queries, which took 1.169 minutes.
 
 ## 2023-09-21
 
