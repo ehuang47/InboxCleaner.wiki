@@ -6,6 +6,7 @@
 - Limiting max number of threads to parse to 2500, which will avoid query limits. Still keeping the retry logic just in case.
 - Bugfix: strange, cannot destructure object properties "name" in for loop like so: `for (const {name, value} of headers)`, probably because name is special or something. Works in console though?
 - Some email headers have a "from" property, switching to regex to find it.
+- Sending emails to trash takes some time to respond so with a 3sec timeout, I just add a delay of 10 seconds before retrying.
 
 
 ## 2023-09-24
