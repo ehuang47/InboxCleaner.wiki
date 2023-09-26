@@ -1,3 +1,8 @@
+## 2023-09-25
+
+- Got limited by the google api query rate, will avoid sending 3.6k requests. Instead, try to increase the starting point for exponential backoff, beginning at 2^5=32 seconds, and up to 3 retries.
+- For some reason, when I switch between google accounts, the gmail api still requests the other gmail account's mailbox.
+
 ## 2023-09-24
 
 - Adding custom axios configurations [ref](https://stackoverflow.com/questions/56074531/how-to-retry-5xx-requests-using-axios) to retry requests after 1 second, which hopefully throttles the request rate.
