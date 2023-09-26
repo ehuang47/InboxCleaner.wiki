@@ -1,7 +1,9 @@
 ## 2023-09-25
 
 - Got limited by the google api query rate, will avoid sending 3.6k requests. Instead, try to increase the starting point for exponential backoff, beginning at 2^5=32 seconds, and up to 3 retries.
-- For some reason, when I switch between google accounts, the gmail api still requests the other gmail account's mailbox.
+- For some reason, when I switch between google accounts, the gmail api still requests the other gmail account's mailbox. Looking at chrome identity, it seems to use the [chrome profile](https://developer.chrome.com/docs/extensions/reference/identity/).
+
+
 
 ## 2023-09-24
 
