@@ -6,7 +6,7 @@
 - Limiting max number of threads to parse to 2500, which will avoid query limits. Still keeping the retry logic just in case.
 - Bugfix: strange, cannot destructure object properties "name" in for loop like so: `for (const {name, value} of headers)`, probably because name is special or something. Works in console though?
 - Some email headers have a "from" property, switching to regex to find it.
-- Sending emails to trash takes some time to respond so with a 3sec timeout, I just add a delay of 10 seconds before retrying.
+- Sending emails to trash takes some time to respond so with a 3sec timeout, I just add a delay of 10 seconds before retrying. Must check axios code of `ECONNABORTED`. This seems to fail? No matter what, the request takes much longer than 3 seconds to complete. I wonder if I can simplify this with [google apps script](https://medium.com/@maxchuquimia/use-google-appsscript-to-move-old-emails-to-the-bin-automatically-8e0ba5a6b627), programmatically calling it from my chrome extension. 
 
 
 ## 2023-09-24
