@@ -2,7 +2,8 @@
 
 - Got limited by the google api query rate, will avoid sending 3.6k requests. Instead, try to increase the starting point for exponential backoff, beginning at 2^5=32 seconds, and up to 3 retries. This longer initial delay is put in place for getting thread data, but all others dont need that.
 - For some reason, when I switch between google accounts, the gmail api still requests the other gmail account's mailbox. Looking at chrome identity, it seems to use the [chrome profile](https://developer.chrome.com/docs/extensions/reference/identity/). Find a way to switch, so I can test with other gmail accounts. At this rate, also move storage to depend on the current user. Then, the reset button should only affect that user entry.
-
+- Decided to separate the map of sender email address to all of its email threads, so it's easier to manage. It helps with consistency, I'm missing some of the threads.
+- Limiting max number of threads to parse to 2500, which will avoid query limits. Still keeping the retry logic just in case.
 
 
 ## 2023-09-24
