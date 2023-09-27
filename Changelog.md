@@ -4,7 +4,7 @@
 - Added simple hover styling for table rows to help clarify what you're selecting, and highlighting background of clickable cells.
 - Prevented users from starting multiple sync and trash operations concurrently to avoid query rate limits. Used inboxsdk widget to notify the users and extracted logic into a `checkProcessing` function, which could be named better..
 - Seems like `identity.getAuthToken` only works on the current profile? 
-  - One source said to remove access permissions for the extension at [myaccount.google.com/permissions](https://myaccount.google.com/permissions). This broke the app and now does not ask for tokens, go here and revoke tokens. Then it should re-request permissions [identity-internals](chrome://identity-internals).
+  - One source said to remove access permissions for the extension at [myaccount.google.com/permissions](https://myaccount.google.com/permissions). This broke the app and now does not ask for tokens, visit <u>chrome://identity-internals</u> and revoke tokens. Then it should re-request permissions.
   - One said you'll need to implement OAuth2 on your own, possibly using `identity.launchWebAuthFlow`. See [stack overflow](https://stackoverflow.com/questions/28675959/login-to-chrome-extension-with-a-google-user-other-than-the-one-in-use-by-chrome) and [github example](https://github.com/mdn/webextensions-examples/tree/1e984e6f2174873cf37f03378825984766ad4e9e/google-userinfo)
 
 
