@@ -20,6 +20,7 @@
     - You can unsubscribe by clicking <u>here</u>
     - To unsubscribe, please click <u>here</u>
 - Had to update my regex to not filter out links starting with trk, not sure why its like that. Added logging for successful and error email body message parsing. Adding regex searches to find unsubscribe links
+- Finally fixed why my code couldn't extract unsub links, it's because i didn't call the function to parse the payload recursively.
 
 ## 2023-09-25
 
