@@ -1,7 +1,7 @@
 ## 2023-09-26
 
 - Deciding to add search query for "unsubscribe", which can filter out several thousand threads and thus that many HTTP requests. In my case, dropped from 3400 to 2018. This will then let my senderThreads map to contain all emails for those subscriptions, and I can use this directly for the populated table.
-- Going to batch my requests to 500 at a time, and wait for those all to finish, before sending the next 500, for retrieving thread data. Similarly for trashing threads, i'll batch it to 10 at a time. This should avoid my exceeding the query limits.
+- Going to batch my requests to 500 at a time, and wait for those all to finish, before sending the next 500, for retrieving thread data. Similarly for trashing threads, i'll batch it to 5 at a time. This should avoid my exceeding the query limits. 10 was too high, I still had timeouts here and there.
 
 ## 2023-09-25
 
