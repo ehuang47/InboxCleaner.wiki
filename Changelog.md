@@ -7,6 +7,7 @@
   - Vanguard has specific steps, with the phrase "To customize your preferences or unsubscribe from alerts, follow these steps"
   - When the thread message is clipped, you need to navigate to the full page to find the unsubscribe link.
   - Unsubscribe link appears in the header, titled <u>Unsubscribe</u>.
+    - Sometimes, if clicked, it's not redirecting, but pops up: **Are you sure you'd like to stop receiving similar messages from Verizon Fios? If so, you'll be taken to <u>this</u> link to unsubscribe.**
   - Unsubscribe link appears in the body of the thread message, in various phrases, with various href innerText.
     - "Click here to <u>unsubscribe</u>".
     - "Click <u>here</u> to unsubscribe".
