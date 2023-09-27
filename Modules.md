@@ -1,3 +1,5 @@
+Note: This is outdated as of 2023. But maybe half of these still apply?
+
 ## Content Scripts
 
 ### content.js
