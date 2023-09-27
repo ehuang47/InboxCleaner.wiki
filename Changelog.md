@@ -1,3 +1,8 @@
+## 2023-09-26
+
+- Deciding to add search query for "unsubscribe", which can filter out several thousand threads and thus that many HTTP requests. In my case, dropped from 3400 to 2018.
+- Going to batch my requests to 500 at a time, and wait for those all to finish, before sending the next 500, for retrieving thread data. Similarly for trashing threads, i'll batch it to 10 at a time. This should avoid my exceeding the query limits.
+
 ## 2023-09-25
 
 - Got limited by the google api query rate, will avoid sending 3.6k requests. Instead, try to increase the starting point for exponential backoff, beginning at 2^5=32 seconds, and up to 3 retries. This longer initial delay is put in place for getting thread data and thread list. Cannot have threadList querying and failing before threadData finishes. 
