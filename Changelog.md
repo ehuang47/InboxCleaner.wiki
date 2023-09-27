@@ -1,3 +1,7 @@
+## 2023-09-27
+
+- Added progress updates through the butter bar, and decided to use the built in timer for messages. Update progress made to last for 60s in case query limits cause user to wait a minute or so.
+
 ## 2023-09-26
 
 - Deciding to add [search query](https://support.google.com/mail/answer/7190?hl=en) for "unsubscribe", which can filter out several thousand threads and thus that many HTTP requests. In my case, dropped from 3400 to 2018. This will then let my senderThreads map to contain all emails for those subscriptions, and I can use this directly for the populated table.
