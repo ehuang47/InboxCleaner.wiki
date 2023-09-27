@@ -16,6 +16,9 @@
     - "<u>Unsubscribe from CARFAX Messages</u>"
     - "<u>Unsubscribe here</u>"
     - Unsubscribe: https://www.lifetime.life/en/membership/unsubscribe.html
+    - Unsubscribe from this campaign <u>here</u>
+    - You can unsubscribe by clicking <u>here</u>
+    - To unsubscribe, please click <u>here</u>
 - Had to update my regex to not filter out links starting with trk, not sure why its like that. Added logging for successful and error email body message parsing. Adding regex searches to find unsubscribe links
 
 ## 2023-09-25
