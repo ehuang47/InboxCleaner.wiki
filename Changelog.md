@@ -3,6 +3,9 @@
 - Added progress updates through the butter bar, and decided to use the built in timer for messages. Update progress made to last for 60s in case query limits cause user to wait a minute or so.
 - Added simple hover styling for table rows to help clarify what you're selecting, and highlighting background of clickable cells.
 - Prevented users from starting multiple sync and trash operations concurrently to avoid query rate limits. Used inboxsdk widget to notify the users and extracted logic into a `checkProcessing` function, which could be named better..
+- Seems like `identity.getAuthToken` only works on the current profile? 
+  - One source said to remove access permissions for the extension at [myaccount.google.com/permissions](https://myaccount.google.com/permissions). 
+  - One said you'll need to implement OAuth2 on your own, possibly using `identity.launchWebAuthFlow`
 
 ## 2023-09-26
 
