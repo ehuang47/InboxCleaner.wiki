@@ -1,6 +1,8 @@
 ## 2023-09-27
 
 - Added progress updates through the butter bar, and decided to use the built in timer for messages. Update progress made to last for 60s in case query limits cause user to wait a minute or so.
+- Added simple hover styling for table rows to help clarify what you're selecting, and highlighting background of clickable cells.
+- Prevented users from starting multiple sync and trash operations concurrently to avoid query rate limits. Used inboxsdk widget to notify the users and extracted logic into a `checkProcessing` function, which could be named better..
 
 ## 2023-09-26
 
