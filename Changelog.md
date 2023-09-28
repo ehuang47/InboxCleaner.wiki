@@ -10,6 +10,7 @@
   - One workaround: Must reset the cached token at identity internals and also remove and re-install the extension, which lets me re-grant permission for a gmail account of my choice. Since newly issued token should be for the selected auth token, just use the response from gmail api, which contains the email address. Causes delay and pretty unworkable. The other alternative is implement OAuth myself, or switch chrome profiles.
 - Annoying refactor: i need message passing for all content script requests that need to retrieve from storage, so it can tell the service worker to make a request to access the current user email, then retrieve from storage, then send a response back asynchronously. My worker receives the message but the response sent is null, even though I log properly.
   - Edit: turns out my offscreen document is sending a response before the service worker, because runtime.sendMessage goes to everyone
+- Submitted for review on web store.
 
 
 ## 2023-09-26
