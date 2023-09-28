@@ -1,4 +1,4 @@
 - [Home](https://github.com/ehuang47/InboxCleaner/wiki)
 - [How it works](https://github.com/ehuang47/InboxCleaner/wiki/How-it-works)
 - [Modules](https://github.com/ehuang47/InboxCleaner/wiki/Modules)
-- [v0.0.0-v0.1.0 Changelog](https://github.com/ehuang47/InboxCleaner/wiki/v0.0.0%E2%80%90v.0.1.0-Changelog)
+- [v0.0.0-v0.1.0 Dev Notes](https://github.com/ehuang47/InboxCleaner/wiki/v0.0.0%E2%80%90v.0.1.0-Changelog)
