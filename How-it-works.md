@@ -1,3 +1,5 @@
+## Overview
+
 1. Service worker executes upon installation or update. It starts listening for messages that were sent by the `chrome.runtime` API, likely from the content script. We are using `chrome.identity.getAuthToken` to get OAuth2.0 tokens for authorization to the user inboxes.
 1. Offscreen documents are created solely for accessing the `DOMParser` API to query the HTML contents of emails for unsubscribe hyperlinks.
 1. When the user navigates to their gmail inbox page, the content script will load the inboxsdk npm module for injecting elements into the UI.  This creates a new route on the left-hand nav menu for viewing email subscriptions. It's also what allows us to display status messages in the bottom left bar, or display a modal widget for alerts.
