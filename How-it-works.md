@@ -27,3 +27,13 @@ Optional: (As of v0.1.0)
 - Delete and reload the extension to reset the account selection process (prompt-select).
 - Create, resolve, re-prioritize issue as you go in the project backlog.
 - Write and update notes as you go in the versioned dev diaries.
+
+## Relevant links, documentation, etc.
+
+- [Chrome API](https://developer.chrome.com/docs/extensions/reference/)
+- [Gmail API reference](https://developers.google.com/gmail/api/reference/rest)
+- [Gmail search query](https://support.google.com/mail/answer/7190?hl=en)
+- [Gmail API quota](https://developers.google.com/gmail/api/reference/quota)
+- [InboxSDK Documentation](https://inboxsdk.github.io/inboxsdk-docs/search-docs/)
+- [InboxSDK Github Examples](https://github.com/InboxSDK/InboxSDK/tree/main/examples)
+
