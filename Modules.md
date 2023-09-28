@@ -1,4 +1,4 @@
-Note: This is outdated as of 2023. But maybe half of these still apply?
+Note: This is outdated as of 09-26-2023. 
 
 ## Content Scripts
 
