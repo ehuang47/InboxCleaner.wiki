@@ -25,4 +25,4 @@ Optional: (As of v0.1.0)
 - Go to <u>chrome://identity-internals</u> to revoke all identity access tokens.
 - Delete and reload the extension to reset the account selection process (prompt-select).
 - Create, resolve, re-prioritize issue as you go in the project backlog.
-- Write and update notes as you go in the versioned changelogs.
+- Write and update notes as you go in the versioned dev diaries.
