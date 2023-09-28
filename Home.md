@@ -25,7 +25,7 @@ As of 9/27/2023, InboxCleaner supports the following features:
     - One workaround is to uninstall the extension, navigate to <u>chrome://identity-internals</u> and revoke all identity tokens. Then, reinstall the extension and try to sync emails. It should prompt you for a specific gmail account. 
     - Another workaround is to sign into a different Chrome profile, then install the extension there. That way, it'll use the Chrome profile's account.
 - `Reset`: click this button to empty the browser's cached email subscriptions.
-- `Unsubscribe`: click this to navigate to the url where you can submit the form to unsubscribe. If it does not appear, click the address and manually find the link to unsubscribe. See these [reasons](#what-is-not-supported?) for why the unsubscribe link could not be extracted.
+- `Unsubscribe`: click this to navigate to the url where you can submit the form to unsubscribe. If it does not appear, click the address and manually find the link to unsubscribe. See these [reasons](#what-is-not-supported) for why the unsubscribe link could not be extracted.
 - Click the sender email address to search and view all threads that they've sent. Tends to also display emails that were not subscriptions.
   - It queries your Gmail mailbox for threads that contain "subscribe". 
   - Venmo is one example where its emails are not subscriptions, but they do match the query because it contains the word "subscribe".
