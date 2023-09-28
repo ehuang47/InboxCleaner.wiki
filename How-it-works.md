@@ -4,3 +4,21 @@
 1. On the Subscriptions route, users can do things such as click the buttons to `Sync Now` or `Reset` and `Trash X threads` in the table, which will send a message that gets picked up by the service worker. The worker starts sending API requests to the Gmail API to do said things, and based on whether it is processing, successful, or errored, it would send more messages to the content script.
    1. Token authorization and retrying requests according to query rate limits or request timeouts are purely handled through axios interceptors.
 1. Other operations like selecting the checkbox and button or trash icon to delete the subscriptions in the table, clicking the sender address to auto-search for all addresses, is purely handled by the content script.
+
+## How do I run, test, and develop it?
+
+1. Go to <u>chrome://extensions/</u> and load the unpacked extension, using the `/dist` folder
+1. `npm start`
+1. If not done already, click `Inspect views service worker (Inactive)`, which opens the console for debugging the service worker.
+
+Repeatedly:
+
+1. Edit code, save changes, let webpack re-bundle and output to dist
+   1. If editing webpack configuration, stop and redo `npm start`.
+1. Click `Update` on <u>chrome://extensions/</u>, optional to clear error logs
+1. Navigate to the Gmail inbox page and/or refresh the page, because the chrome context would be invalidated 
+1. Be on the subscription route and do whatever, test things. Look at the dev console here as well, for debugging content script
+
+Optional: (As of v0.1.0)
+- Go to <u>chrome://identity-internals</u> to revoke all identity access tokens.
+- Delete and reload the extension to reset the account selection process (prompt-select).
