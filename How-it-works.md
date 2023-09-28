@@ -12,6 +12,7 @@
 1. Go to <u>chrome://extensions/</u> and load the unpacked extension, using the `/dist` folder
 1. `npm start`
 1. If not done already, click `Inspect views service worker (Inactive)`, which opens the console for debugging the service worker.
+   1. Can view storage by entering `chrome.storage.local.get(console.log)`
 
 Repeatedly:
 
