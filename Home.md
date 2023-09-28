@@ -61,7 +61,7 @@ There's a list of emails I recorded back in 2021 (may not be reliable) whose lin
   - email@engage.windows.com
   - fortnite@epicgames.com
 
-Some emails have a non-standard text that contains the hyperlink for redirecting you for unsubscribing. Some example phrases are:
+Some emails have a non-standard text that contains the hyperlink for redirecting you for unsubscribing. This extension does not pick up on and extract them. Some example phrases are:
   - Venmo emails have that word, but there's no link to unsubscribe. Says "You cannot unsubscribe from these emails".
   - Vanguard has specific steps, with the phrase "To customize your preferences or unsubscribe from alerts, follow these steps"
   - When the thread message is clipped, you need to navigate to the full page to find the unsubscribe link.
@@ -78,3 +78,9 @@ Some emails have a non-standard text that contains the hyperlink for redirecting
     - Unsubscribe from this campaign <u>here</u>
     - You can unsubscribe by clicking <u>here</u>
     - To unsubscribe, please click <u>here</u>
+
+Major features missing: 
+- Storing and switching between separate google accounts, same Chrome profile.
+- Testing compatibility with more than 3000 emails/ 2000 subscriptions in the inbox (query rate limiting).
+- Testing compatibility with moving more than 212 threads to the trash at a time (request timeouts).
+- Testing syncing from the first time to the second time, to see if it properly updates the subscriptions list.
