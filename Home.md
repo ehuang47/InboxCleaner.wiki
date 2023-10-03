@@ -37,13 +37,13 @@ As of 9/27/2023, InboxCleaner supports the following features:
 
 After using this extension to filter out and unsubscribe to all the emails, you probably don't need it anymore. You'll be able to manually manage future emails.
 
-Follow the instructions below to automatically filter out emails that have subscriptions out of your inbox and into the category with the `Junk` label. You can also customize this how you'd like, if you do want to keep some of your email subscriptions.
+Follow the instructions below to automatically filter out emails that have subscriptions out of your inbox and into a category with a custom label. You can also customize this how you'd like, if you do want to keep some of your email subscriptions.
 
-1. In Gmail, click the icon in the right of the search bar, and type in the `unsubscribe` key word for Gmail to filter. Then click `Create filter`.
+1. In Gmail, click the icon in the right of the search bar, and type in the `unsubscribe` for Gmail's filter "has the words". Then click `Create filter`.
 
 ![Creating the filter](https://github.com/ehuang47/InboxCleaner/blob/main/assets/1-filter.png)
 
-2. You'll be asked to set some actions for when an email is received and matches your filter. I personally choose to archive it and apply a custom label `Junk`. Click `Create filter` to finalize it.
+2. You'll be asked to set some actions for when an email is received and matches your filter. I personally choose to archive it and apply a custom label `Unsubscribe` or `Junk`. Click `Create filter` to finalize it. You also have the option of selecting the last option `Also apply filter to matching conversations`. That way, you can select all emails with this label and mass-delete everything instead of using this extension.
 ![Setting filter actions](https://github.com/ehuang47/InboxCleaner/blob/main/assets/2-filter.png)
 
 3. Now, your actions will be applied to all future emails that match this filter. You can manage, edit, and delete this filter by going to the top right and clicking the Settings (gear icon), and following `See all settings > Filters and Blocked Addresses`.
